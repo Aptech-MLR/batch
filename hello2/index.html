@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeTravel | Premium Travel Experiences</title>
+    <meta name="description" content="Discover luxury travel experiences with LuxeTravel. Exclusive destinations, tailor-made packages, and unforgettable adventures.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Luxe<span>Travel</span></a>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="destinations.html" class="nav-link">Destinations</a></li>
+                    <li class="nav-item"><a href="packages.html" class="nav-link">Packages</a></li>
+                    <li class="nav-item"><a href="booking.html" class="nav-link">Booking</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide slide-1 active"></div>
+            <div class="slide slide-2"></div>
+            <div class="slide slide-3"></div>
+        </div>
+        <div class="slide-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover Your Next <span>Adventure</span></h1>
+                <p class="hero-subtitle">Experience the world's most breathtaking destinations with our exclusive luxury travel packages</p>
+                <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+                <a href="packages.html" class="btn btn-secondary">View Packages</a>
+            </div>
+        </div>
+        <div class="slide-indicators">
+            <div class="indicator active" data-slide="0"></div>
+            <div class="indicator" data-slide="1"></div>
+            <div class="indicator" data-slide="2"></div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured <span>Destinations</span></h2>
+                <p class="section-subtitle">Explore our curated selection of the world's most extraordinary places</p>
+                <div class="divider"></div>
+            </div>
+            <div class="featured-grid">
+                <!-- Destination 1 -->
+                <div class="featured-card">
+                    <div class="featured-img">
+                        <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Santorini, Greece">
+                    </div>
+                    <div class="featured-content">
+                        <h3>Santorini</h3>
+                        <p>Whitewashed buildings with blue domes overlooking the Aegean Sea</p>
+                        <a href="destination-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+                <!-- Destination 2 -->
+                <div class="featured-card">
+                    <div class="featured-img">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Kyoto, Japan">
+                    </div>
+                    <div class="featured-content">
+                        <h3>Kyoto</h3>
+                        <p>Ancient temples, traditional tea houses, and stunning cherry blossoms</p>
+                        <a href="destination-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+                <!-- Destination 3 -->
+                <div class="featured-card">
+                    <div class="featured-img">
+                        <img src="https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Safari, Kenya">
+                    </div>
+                    <div class="featured-content">
+                        <h3>Maasai Mara</h3>
+                        <p>Witness the great migration and Africa's majestic wildlife</p>
+                        <a href="destination-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+                <!-- Destination 4 -->
+                <div class="featured-card">
+                    <div class="featured-img">
+                        <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Paris, France">
+                    </div>
+                    <div class="featured-content">
+                        <h3>Paris</h3>
+                        <p>The city of love, art, and unparalleled culinary experiences</p>
+                        <a href="destination-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="destinations.html" class="btn btn-primary">View All Destinations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Packages -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured <span>Packages</span></h2>
+                <p class="section-subtitle">Tailor-made experiences for the discerning traveler</p>
+                <div class="divider"></div>
+            </div>
+            <div class="featured-grid">
+                <!-- Package 1 -->
+                <div class="featured-card">
+                    <div class="featured-img">
+                        <img src="https://images.unsplash.com/photo-1533107862482-0e6974b06ec4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Italian Luxury">
+                        <div class="package-badge">From $5,999</div>
+                    </div>
+                    <div class="featured-content">
+                        <h3>Italian Luxury Escape</h3>
+                        <p>14-day journey through Rome, Florence, Venice, and the Amalfi Coast</p>
+                        <a href="packages.html" class="btn btn-primary">View Package</a>
+                    </div>
+                </div>
+                <!-- Package 2 -->
+                <div class="featured-card">
+                    <div class="featured-img">
+                        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Asian Adventure">
+                        <div class="package-badge">From $7,499</div>
+                    </div>
+                    <div class="featured-content">
+                        <h3>Asian Adventure</h3>
+                        <p>21-day luxury tour through Japan, Thailand, and Bali</p>
+                        <a href="packages.html" class="btn btn-primary">View Package</a>
+                    </div>
+                </div>
+                <!-- Package 3 -->
+                <div class="featured-card">
+                    <div class="featured-img">
+                        <img src="https://images.unsplash.com/photo-1503917988258-f87a78e3c995?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Caribbean Paradise">
+                        <div class="package-badge">From $9,999</div>
+                    </div>
+                    <div class="featured-content">
+                        <h3>Caribbean Paradise</h3>
+                        <p>10-day private island retreat with yacht charter included</p>
+                        <a href="packages.html" class="btn btn-primary">View Package</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="packages.html" class="btn btn-primary">View All Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-preview-grid">
+                <div class="about-preview-content">
+                    <div class="section-header">
+                        <h2 class="section-title">About <span>LuxeTravel</span></h2>
+                        <div class="divider"></div>
+                    </div>
+                    <p>Founded in 2010, LuxeTravel has been crafting extraordinary travel experiences for discerning clients worldwide. Our team of expert travel designers has visited every destination we offer, ensuring first-hand knowledge and exclusive access.</p>
+                    <p>We believe travel should be transformative, not just transactional. That's why we go beyond the ordinary to create journeys that inspire, delight, and create lifelong memories.</p>
+                    <a href="about.html" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="about-preview-img">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="LuxeTravel Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">Luxe<span>Travel</span></h3>
+                    <p>Crafting extraordinary travel experiences for discerning clients worldwide since 2010.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Luxury Cruises</a></li>
+                        <li><a href="#">Private Jet Travel</a></li>
+                        <li><a href="#">Villa Rentals</a></li>
+                        <li><a href="#">Honeymoon Packages</a></li>
+                        <li><a href="#">Family Vacations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive exclusive offers and travel inspiration.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 LuxeTravel. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile navigation toggle
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-list').classList.toggle('active');
+            this.classList.toggle('active');
+        });
+
+        // Hero Slider
+        const slides = document.querySelectorAll('.slide');
+        const indicators = document.querySelectorAll('.indicator');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            indicators.forEach(indicator => indicator.classList.remove('active'));
+            
+            slides[index].classList.add('active');
+            indicators[index].classList.add('active');
+            currentSlide = index;
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        // Set up click events for indicators
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => showSlide(index));
+        });
+
+        // Auto-advance slides every 5 seconds
+        setInterval(nextSlide, 5000);
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

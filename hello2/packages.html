@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Packages | LuxeTravel</title>
+    <meta name="description" content="Discover our luxury travel packages to the world's most beautiful destinations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Luxe<span>Travel</span></a>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="destinations.html" class="nav-link">Destinations</a></li>
+                    <li class="nav-item"><a href="packages.html" class="nav-link active">Packages</a></li>
+                    <li class="nav-item"><a href="booking.html" class="nav-link">Booking</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Packages Page -->
+    <section class="packages-page">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Travel <span>Packages</span></h2>
+                <p class="section-subtitle">Tailor-made experiences for the discerning traveler</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="packages-filter">
+                <button class="filter-btn active" data-filter="all">All Packages</button>
+                <button class="filter-btn" data-filter="europe">Europe</button>
+                <button class="filter-btn" data-filter="asia">Asia</button>
+                <button class="filter-btn" data-filter="americas">Americas</button>
+                <button class="filter-btn" data-filter="africa">Africa</button>
+                <button class="filter-btn" data-filter="honeymoon">Honeymoon</button>
+            </div>
+            
+            <div class="packages-grid">
+                <!-- Package 1 -->
+                <div class="package-card" data-category="europe honeymoon">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1533107862482-0e6974b06ec4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Italian Luxury">
+                        <div class="package-badge">From $5,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Italian Luxury Escape</h3>
+                        <p>14-day journey through Rome, Florence, Venice, and the Amalfi Coast</p>
+                        <ul class="package-details">
+                            <li><i class="fas fa-calendar-alt"></i> Duration: 14 days</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Destinations: Rome, Florence, Venice, Amalfi Coast</li>
+                            <li><i class="fas fa-hotel"></i> Accommodation: 5-star hotels & boutique villas</li>
+                        </ul>
+                        <a href="booking.html?package=italian-luxury" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 2 -->
+                <div class="package-card" data-category="asia">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Asian Adventure">
+                        <div class="package-badge">From $7,499</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Asian Adventure</h3>
+                        <p>21-day luxury tour through Japan, Thailand, and Bali</p>
+                        <ul class="package-details">
+                            <li><i class="fas fa-calendar-alt"></i> Duration: 21 days</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Destinations: Tokyo, Kyoto, Bangkok, Bali</li>
+                            <li><i class="fas fa-hotel"></i> Accommodation: Luxury ryokans & 5-star resorts</li>
+                        </ul>
+                        <a href="booking.html?package=asian-adventure" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 3 -->
+                <div class="package-card" data-category="americas honeymoon">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1503917988258-f87a78e3c995?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Caribbean Paradise">
+                        <div class="package-badge">From $9,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Caribbean Paradise</h3>
+                        <p>10-day private island retreat with yacht charter included</p>
+                        <ul class="package-details">
+                            <li><i class="fas fa-calendar-alt"></i> Duration: 10 days</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Destinations: Private island, St. Lucia, Barbados</li>
+                            <li><i class="fas fa-hotel"></i> Accommodation: Private beach villa</li>
+                        </ul>
+                        <a href="booking.html?package=caribbean-paradise" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 4 -->
+                <div class="package-card" data-category="africa">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="African Safari">
+                        <div class="package-badge">From $8,299</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>African Safari Adventure</h3>
+                        <p>12-day luxury safari through Kenya and Tanzania</p>
+                        <ul class="package-details">
+                            <li><i class="fas fa-calendar-alt"></i> Duration: 12 days</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Destinations: Maasai Mara, Serengeti, Ngorongoro</li>
+                            <li><i class="fas fa-hotel"></i> Accommodation: Luxury safari lodges</li>
+                        </ul>
+                        <a href="booking.html?package=african-safari" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 5 -->
+                <div class="package-card" data-category="europe">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Paris & Beyond">
+                        <div class="package-badge">From $6,799</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Paris & Beyond</h3>
+                        <p>10-day cultural journey through France's most beautiful regions</p>
+                        <ul class="package-details">
+                            <li><i class="fas fa-calendar-alt"></i> Duration: 10 days</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Destinations: Paris, Provence, French Riviera</li>
+                            <li><i class="fas fa-hotel"></i> Accommodation: Boutique hotels & chateaux</li>
+                        </ul>
+                        <a href="booking.html?package=paris-beyond" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 6 -->
+                <div class="package-card" data-category="asia">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Maldives Retreat">
+                        <div class="package-badge">From $7,899</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Maldives Luxury Retreat</h3>
+                        <p>8-day overwater bungalow experience with private butler</p>
+                        <ul class="package-details">
+                            <li><i class="fas fa-calendar-alt"></i> Duration: 8 days</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Destinations: Private island, Maldives</li>
+                            <li><i class="fas fa-hotel"></i> Accommodation: Overwater villa</li>
+                        </ul>
+                        <a href="booking.html?package=maldives-retreat" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">Luxe<span>Travel</span></h3>
+                    <p>Crafting extraordinary travel experiences for discerning clients worldwide since 2010.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Luxury Cruises</a></li>
+                        <li><a href="#">Private Jet Travel</a></li>
+                        <li><a href="#">Villa Rentals</a></li>
+                        <li><a href="#">Honeymoon Packages</a></li>
+                        <li><a href="#">Family Vacations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive exclusive offers and travel inspiration.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 LuxeTravel. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile navigation toggle
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-list').classList.toggle('active');
+            this.classList.toggle('active');
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Package filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const packageCards = document.querySelectorAll('.package-card');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    packageCards.forEach(card => {
+                        if (filterValue === 'all' || card.getAttribute('data-category').includes(filterValue)) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Get package from URL for booking links
+            const urlParams = new URLSearchParams(window.location.search);
+            const packageParam = urlParams.get('package');
+            if (packageParam) {
+                const bookingLinks = document.querySelectorAll('a[href="booking.html"]');
+                bookingLinks.forEach(link => {
+                    link.href = `booking.html?package=${packageParam}`;
+                });
+            }
+        });
+    </script>
+</body>
+</html>
